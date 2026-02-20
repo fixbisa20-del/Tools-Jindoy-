@@ -1,0 +1,5 @@
+{
+  "name": "CyberOps Suite",
+  "description": "A comprehensive cybersecurity education and simulation dashboard featuring network pentesting, web exploitation, OSINT, and more.",
+  "requestFramePermissions": []
+}
